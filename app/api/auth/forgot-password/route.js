@@ -300,4 +300,36 @@ export async function POST(req) {
 
     if (!validateEmail(email_normalized)) {
       return NextResponse.json(
-        { success: false, error: 'Please enter a vali
+        { success: false, error: 'Please enter a valid email address.' },
+        { status: 400 }
+      );
+    }
+
+    // --- TRIGGER PASSWORD RESET ---
+    const { error } = await supabase.auth.resetPasswordForEmail(email_normalized, {
+      redirectTo: `${req.headers.get("origin")}/auth/callback?next=/update-password`,
+    });
+
+    if (error) {
+      console.error(`[${DEVELOPER_IDENTITY} API] Password reset error:`, error);
+    }
+
+    return NextResponse.json(
+      { success: true, message: 'If an account with that email exists, a password reset link has been sent.' },
+      { status: 200 }
+    );
+  } catch (err) {
+    console.error(`[${DEVELOPER_IDENTITY} API] Forgot password endpoint error:`, err);
+    return NextResponse.json(
+      { success: false, error: '🔴 Server error. Please try again later.' },
+      { status: 500 }
+    );
+  }
+}
+
+export async function GET(req) {
+  return NextResponse.json(
+    { error: 'Method not allowed' },
+    { status: 405 }
+  );
+}
