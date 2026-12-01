@@ -285,3 +285,67 @@ export async function POST(req) {
             secure: process.env.NODE_ENV === 'production',
             sameSite: 'lax',
             
+            path: '/',
+            maxAge: 7 * 24 * 60 * 60
+          });
+
+          cookieStore.set('nappier_user_id', userId, {
+            httpOnly: false,
+            secure: process.env.NODE_ENV === 'production',
+            sameSite: 'lax',
+            path: '/',
+            maxAge: 7 * 24 * 60 * 60
+          });
+
+          cookieStore.set('nappier_user_email', email_normalized, {
+            httpOnly: false,
+            secure: process.env.NODE_ENV === 'production',
+            sameSite: 'lax',
+            path: '/',
+            maxAge: 7 * 24 * 60 * 60
+          });
+        }
+      } catch (autoLoginErr) {
+        console.error(`[${DEVELOPER_IDENTITY} API] Auto-login failed:`, autoLoginErr);
+      }
+
+      return NextResponse.json(
+        {
+          success: true,
+          message: `✨ Account created successfully! Welcome, ${name_sanitized.split(' ')[0]}!`,
+          user: {
+            id: userId,
+            email: email_normalized,
+            name: name_sanitized,
+            role: 'user'
+          },
+          redirect: '/chat'
+        },
+        { status: 201 }
+      );
+
+    } catch (authErr) {
+      console.error(`[${DEVELOPER_IDENTITY} API] Supabase auth error:`, authErr);
+      await storeRegistrationActivity(null, email_normalized, clientIP, userAgent, 'failed_exception');
+
+      return NextResponse.json(
+        { error: '⚠️ An unexpected error occurred. Please try again.' },
+        { status: 500 }
+      );
+    }
+
+  } catch (err) {
+    console.error(`[${DEVELOPER_IDENTITY} API] Registration endpoint error:`, err);
+    return NextResponse.json(
+      { error: '🔴 Server error. Please try again later.' },
+      { status: 500 }
+    );
+  }
+}
+
+export async function GET(req) {
+  return NextResponse.json(
+    { error: 'Method not allowed' },
+    { status: 405 }
+  );
+}
