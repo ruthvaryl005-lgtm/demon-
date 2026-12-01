@@ -244,4 +244,22 @@
                     {['24h', '7d', '30d'].map(range => (
                       <button
                         key={range}
-                        onClick={() => setDateRan
+                        onClick={() => setDateRange(range)}
+                        className={`px-3 py-1.5 text-xs rounded-xl transition ${dateRange === range ? "bg-[#ff2e63] text-white font-medium" : "bg-white/5 text-slate-400 hover:text-white"}`}
+                      >
+                        {range}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+                <div className="h-64 flex items-center justify-center text-slate-500 text-sm">
+                  Interactive chart view rendering with {messages.length} total messages
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  )
+}
