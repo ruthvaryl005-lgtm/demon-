@@ -291,4 +291,16 @@ export default function AdminDashboard() {
 
         {requests.length === 0 ? (
           <div className="rounded-3xl border border-white/10 bg-[#100b13]/60 p-12 text-center backdrop-blur-xl">
-            <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl border border-
+            <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-purple-400">
+              <svg className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4" />
+              </svg>
+            </div>
+            <h3 className="text-lg font-medium text-white">No requests found</h3>
+            <p className="mt-1 text-sm text-purple-200/60">New requests will appear here when submitted.</p>
+          </div>
+        ) : null}
+      </div>
+    </div>
+  );
+}
