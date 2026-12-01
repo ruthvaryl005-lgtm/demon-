@@ -1,4 +1,6 @@
-    // Continue fetchAIMetrics
+  const fetchAIMetrics = useCallback(async () => {
+    setIsRefreshing(true)
+    try {
     const { data: usersData, error: usersError } = await supabase
       .from('profiles')
       .select('*', { count: 'exact' })
