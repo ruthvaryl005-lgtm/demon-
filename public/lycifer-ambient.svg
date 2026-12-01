@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <radialGradient id="ember" cx="0" cy="0" r="1" gradientTransform="matrix(0 610 -680 0 1130 500)" gradientUnits="userSpaceOnUse"><stop stop-color="#ff572f" stop-opacity=".34"/><stop offset=".38" stop-color="#a42c66" stop-opacity=".2"/><stop offset="1" stop-color="#120c27" stop-opacity="0"/></radialGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="matrix(0 340 -360 0 1130 490)" gradientUnits="userSpaceOnUse"><stop stop-color="#ffbd68" stop-opacity=".52"/><stop offset=".35" stop-color="#f05a49" stop-opacity=".2"/><stop offset="1" stop-color="#6c2a70" stop-opacity="0"/></radialGradient>
+    <linearGradient id="horn" x1="956" x2="1240" y1="175" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#ffd18b"/><stop offset=".25" stop-color="#d98372"/><stop offset=".58" stop-color="#66345f"/><stop offset="1" stop-color="#201329"/></linearGradient>
+    <linearGradient id="face" x1="1030" x2="1270" y1="400" y2="795" gradientUnits="userSpaceOnUse"><stop stop-color="#d58b7f"/><stop offset=".32" stop-color="#7f4b65"/><stop offset=".68" stop-color="#36253f"/><stop offset="1" stop-color="#171421"/></linearGradient>
+    <linearGradient id="armor" x1="910" x2="1300" y1="700" y2="1000" gradientUnits="userSpaceOnUse"><stop stop-color="#6c315a"/><stop offset=".5" stop-color="#2b2039"/><stop offset="1" stop-color="#11121e"/></linearGradient>
+    <linearGradient id="eye" x1="1030" x2="1220" y1="520" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0ad"/><stop offset=".5" stop-color="#ff9b55"/><stop offset="1" stop-color="#ff493d"/></linearGradient>
+    <filter id="softGlow" x="700" y="60" width="800" height="900" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="34"/></filter>
+    <filter id="eyeGlow" x="940" y="465" width="380" height="190" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <ellipse cx="1130" cy="520" fill="url(#ember)" rx="620" ry="580"/><ellipse cx="1130" cy="480" fill="url(#halo)" rx="460" ry="420"/>
+  <g opacity=".55" filter="url(#softGlow)"><path d="M1090 110c-82 68-110 160-69 245 35 73 37 120 4 191-43 92-38 196 23 304 42 74 40 127 14 178h253c-34-72-25-130 21-206 58-96 54-193 9-278-34-65-31-119 9-192 49-91 20-185-76-253-64-46-126-43-188 11Z" fill="#fb553f"/></g>
+  <g opacity=".92">
+    <path d="M1036 449c-87-101-150-222-125-334 10-45 33-80 68-108-4 78 19 131 72 165 44 29 65 67 62 114l-77 163Z" fill="url(#horn)" stroke="#ffc17a" stroke-opacity=".56" stroke-width="5"/>
+    <path d="M1202 449c87-101 150-222 125-334-10-45-33-80-68-108 4 78-19 131-72 165-44 29-65 67-62 114l77 163Z" fill="url(#horn)" stroke="#ffc17a" stroke-opacity=".56" stroke-width="5"/>
+    <path d="M1003 330c39 51 84 78 137 82m95-82c-39 51-84 78-137 82" stroke="#ffe0a2" stroke-opacity=".46" stroke-width="8" stroke-linecap="round"/>
+    <path d="M966 690c8-107 63-187 132-225 27-15 58-23 91-23s64 8 91 23c69 38 124 118 132 225l-37 310h-372l-37-310Z" fill="url(#armor)" stroke="#c77874" stroke-opacity=".34" stroke-width="5"/>
+    <path d="M1003 474c34-58 94-94 174-94s140 36 174 94c-8 39-12 99-17 153-9 96-55 176-157 211-102-35-148-115-157-211-5-54-9-114-17-153Z" fill="url(#face)" stroke="#ffd09a" stroke-opacity=".24" stroke-width="5"/>
+    <path d="M1034 532c37-31 77-37 122-17-30 37-66 53-112 47l-10-30Zm236 0c-37-31-77-37-122-17 30 37 66 53 112 47l10-30Z" fill="#24182b"/>
+    <path d="M1048 543c29-17 60-19 91-8-25 16-52 22-84 17l-7-9Zm208 0c-29-17-60-19-91-8 25 16 52 22 84 17l7-9Z" fill="url(#eye)"/>
+    <path d="M1150 537v94l-25 33 25 17 25-17-25-33" fill="#35223b" stroke="#f1a181" stroke-opacity=".38" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M1090 698c37 28 83 36 120 0" stroke="#ffb47a" stroke-opacity=".7" stroke-width="7" stroke-linecap="round"/><path d="M1099 704h102" stroke="#201522" stroke-width="14" stroke-linecap="round"/>
+    <path d="M1008 790c41 56 91 91 142 106 51-15 101-50 142-106l42 210H966l42-210Z" fill="url(#armor)"/><path d="m1020 818 90 76-76 9m222-85-90 76 76 9" stroke="#d87968" stroke-opacity=".6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M1150 792v207" stroke="#f0a166" stroke-opacity=".5" stroke-width="4"/>
+  </g>
+  <g fill="#ffb66c" opacity=".68"><circle cx="780" cy="650" r="3"/><circle cx="850" cy="420" r="2"/><circle cx="1378" cy="350" r="3"/><circle cx="1440" cy="670" r="2"/><circle cx="900" cy="820" r="3"/><circle cx="1300" cy="180" r="2"/><path d="M821 530c18-21 18-40 0-58-18 18-18 37 0 58Zm532 200c14-17 14-32 0-47-14 15-14 30 0 47Z"/></g>
+  <path d="M850 940c150-72 274-96 386-74 94 18 178 17 264-19" stroke="#ff9b67" stroke-opacity=".16" stroke-width="3"/>
+</svg>

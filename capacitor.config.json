@@ -1,0 +1,9 @@
+{
+  "appId": "com.nappier.demonai",
+  "appName": "Demon AI",
+  "webDir": "public",
+  "server": {
+    "url": "https://demon-ai.vercel.app",
+    "cleartext": true
+  }
+}
