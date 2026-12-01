@@ -48,7 +48,7 @@
   } finally {
     setIsRefreshing(false)
   }
-}, [supabase, getDateRangeFilter, checkTablesExist, showToast])
+}, [supabase, getDateRangeFilter, checkTablesExist, showToast]))
 
   // ==================== INITIALIZATION EFFECT ====================
   useEffect(() => {
